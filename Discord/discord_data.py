@@ -2,15 +2,18 @@ import discord
 from discord.ext import commands
 import asyncio
 from datetime import datetime, timedelta
+from dotenv import load_dotenv
+import os
 import json
+
 
 # ============================================================================
 # CONFIGURATION - Edit these values
 # ============================================================================
 
 # Discord Bot Configuration
-BOT_TOKEN = 'MTQzNTA0Njc4MDE4OTQxMzU3OA.Gka3Zj.w7sNmTm-AENMV_VtUZpCM0OdRZGl_p1pCBHy84'   # Your bot token from Discord Developer Portal
-GUILD_ID = 1434563953790287893     # Your Discord server ID (right-click server > Copy Server ID)
+BOT_TOKEN = os.getenv("BOT_TOKEN")   # Your bot token from Discord Developer Portal
+GUILD_ID = os.getenv("GUILD_ID")     # Your Discord server ID (right-click server > Copy Server ID)
 
 # Time Range Configuration
 # Format: 'YYYY-MM-DD' for dates, 'HH:MM' for times (24-hour format)

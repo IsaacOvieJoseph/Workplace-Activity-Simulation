@@ -405,7 +405,7 @@ if __name__ == "__main__":
 • End time MUST be after start time
 • Bot uses your system's local time
 • Never share your bot token publicly
-• Ensure bot has proper Discord permissions
+• Ensure bot has proper Discord permissions 
 
 ═══════════════════════════════════════════════════════════════
     """.format(START_DATE=START_DATE, START_TIME=START_TIME, 
